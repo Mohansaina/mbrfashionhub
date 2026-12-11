@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+:root {
+  --background: #faf9f7;
+  --foreground: #141414;
+  --brand-crimson: #9e0b22;
+  --brand-crimson-dark: #780719;
+  --brand-forest: #2e5247;
+  --brand-amber: #d97719;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-brand-crimson: var(--brand-crimson);
+  --color-brand-crimson-dark: var(--brand-crimson-dark);
+  --color-brand-forest: var(--brand-forest);
+  --color-brand-amber: var(--brand-amber);
+  --font-sans: var(--font-jakarta);
+  --font-display: var(--font-oswald);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-jakarta), system-ui, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Hide scrollbars cleanly on horizontal mobile filter strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
